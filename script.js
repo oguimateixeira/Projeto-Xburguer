@@ -32,15 +32,20 @@ function Mapeando() {
 }
 
 function SumAll() {
-    const Somando = menuOpitions.reduce((acc,ValorTotal)=>acc + ValorTotal.price,0)
-    list.innerHTML =
+  const Somando = menuOpitions.reduce((acc, ValorTotal) => acc + ValorTotal.price, 0)
+
+  list.innerHTML =
     `
-        <li>
-            <p> O Valor da soma de todos os Lanches é : R$ ${Somando}</p>
-        </li>
-    
+      <li>
+        <div class="resultado-soma">
+          <span>O Valor da soma de todos os Lanches é:</span><br>
+          <strong>R$ ${Somando}</strong>
+        </div>
+      </li>
     `
 }
+
+
 
 function Filtrando(){
     const FilterAll = menuOpitions.filter((vaganos) => vaganos.vegan)
